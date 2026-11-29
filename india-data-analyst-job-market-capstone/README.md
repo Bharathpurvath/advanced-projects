@@ -6,6 +6,8 @@
 
 The Power BI pages below are captured from Power BI Desktop (29 November 2026; 27 Oct 2026 snapshot, 45 listings). The live aggregate dashboard is captured from the GitHub Pages site (1 November 2026). The downloadable `.pbix` is provided separately in [`powerbi/`](powerbi/).
 
+*These Power BI captures predate the 29 November report edits (totals row hidden on the Skill demand table, data labels enabled on the Role comparison chart). Those edits were made directly in the report definition and still need visual verification by opening the report in Power BI Desktop; fresh captures will replace these after that check.*
+
 **Live aggregate dashboard**
 
 ![Screenshot of the live aggregate job-market dashboard](screenshots/live-dashboard.png)
