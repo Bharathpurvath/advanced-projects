@@ -4,19 +4,19 @@
 
 ## Dashboard screenshots
 
-Captured from the live GitHub Pages dashboards on 1 November 2026. The Power BI preview is a browser-based view of the report pages; the downloadable `.pbix` is provided separately in [`powerbi/`](powerbi/).
+The Power BI pages below are captured from Power BI Desktop (29 November 2026; 27 Oct 2026 snapshot, 45 listings). The live aggregate dashboard is captured from the GitHub Pages site (1 November 2026). The downloadable `.pbix` is provided separately in [`powerbi/`](powerbi/).
 
 **Live aggregate dashboard**
 
 ![Screenshot of the live aggregate job-market dashboard](screenshots/live-dashboard.png)
 
-**Power BI preview — Skill demand**
+**Power BI Desktop: Skill demand**
 
-![Screenshot of the Skill demand page](screenshots/powerbi-preview.png)
+![Screenshot of the Skill demand page in Power BI Desktop](screenshots/powerbi-desktop-skill-demand.png)
 
-**Power BI preview — Role comparison**
+**Power BI Desktop: Role comparison**
 
-![Screenshot of the Role comparison page](screenshots/powerbi-role-comparison.png)
+![Screenshot of the Role comparison page in Power BI Desktop](screenshots/powerbi-desktop-role-comparison.png)
 
 ## Question
 
