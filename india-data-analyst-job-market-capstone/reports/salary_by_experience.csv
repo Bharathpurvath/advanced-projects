@@ -1,3 +1,5 @@
 experience_level,salary_currency,salary_period,salary_ads,mean_midpoint,salary_min,salary_max
-mid,INR,annual,3,702516.6666666666,425000.0,1000000.0
+mid,INR,annual,4,739387.5,425000.0,1250000.0
+mid,INR,monthly,1,57500.0,55000.0,60000.0
 mid,USD,monthly,1,1650.0,1500.0,1800.0
+senior,INR,monthly,1,1340902.5,1162350.0,1519455.0
