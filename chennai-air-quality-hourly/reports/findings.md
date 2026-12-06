@@ -2,15 +2,15 @@
 
 ## Sample and provenance
 
-- Coverage: **2026-10-11 00:00** to **2026-12-04 23:00 IST**, 1,320 hourly timestamps.
+- Coverage: **2026-10-11 00:00** to **2026-12-05 23:00 IST**, 1,344 hourly timestamps.
 - Requested coordinates: **13.0827° N, 80.2707° E**; the returned model grid coordinates are preserved in `data/chennai_hourly.csv`.
 - PM2.5 is a gridded CAMS model estimate served through Open-Meteo, not a station reading. Weather is Open-Meteo historical reanalysis.
 
 ## Findings
 
-1. **Hour-of-day pattern:** highest hourly mean was at **18:00 IST** (27.27 µg/m³). Commute windows (07:00–09:59 and 17:00–19:59) averaged **25.96 µg/m³** (median 20.00) versus **25.20 µg/m³** at other hours.
-2. **Rain comparison:** rain hours averaged **11.31 µg/m³** across 481 hours and dry hours averaged **33.47 µg/m³** across 839 hours. Hours immediately before a rainy next hour averaged **11.19 µg/m³** versus **33.53 µg/m³** otherwise. These are descriptive associations, not evidence that rain caused a change.
-3. **Sunday:** mean of hourly PM2.5 averages was **27.30 µg/m³** on Sundays and **25.07 µg/m³** Monday–Saturday. Interpret cautiously with this short sample.
+1. **Hour-of-day pattern:** highest hourly mean was at **18:00 IST** (27.41 µg/m³). Commute windows (07:00–09:59 and 17:00–19:59) averaged **26.11 µg/m³** (median 20.50) versus **25.34 µg/m³** at other hours.
+2. **Rain comparison:** rain hours averaged **11.35 µg/m³** across 482 hours and dry hours averaged **33.46 µg/m³** across 862 hours. Hours immediately before a rainy next hour averaged **11.24 µg/m³** versus **33.53 µg/m³** otherwise. These are descriptive associations, not evidence that rain caused a change.
+3. **Sunday:** mean of hourly PM2.5 averages was **27.30 µg/m³** on Sundays and **25.24 µg/m³** Monday–Saturday. Interpret cautiously with this short sample.
 
 ## Caveats
 
