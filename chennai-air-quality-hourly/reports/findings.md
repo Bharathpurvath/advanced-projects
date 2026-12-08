@@ -8,9 +8,9 @@
 
 ## Findings
 
-1. **Hour-of-day pattern:** highest hourly mean was at **19:00 IST** (28.12 µg/m³). Commute windows (07:00–09:59 and 17:00–19:59) averaged **26.81 µg/m³** (median 21.70) versus **26.02 µg/m³** at other hours.
-2. **Rain comparison:** rain hours averaged **11.35 µg/m³** across 482 hours and dry hours averaged **34.09 µg/m³** across 910 hours. Hours immediately before a rainy next hour averaged **11.24 µg/m³** versus **34.15 µg/m³** otherwise. These are descriptive associations, not evidence that rain caused a change.
-3. **Sunday:** mean of hourly PM2.5 averages was **29.01 µg/m³** on Sundays and **25.71 µg/m³** Monday–Saturday. Interpret cautiously with this short sample.
+1. **Hour-of-day pattern:** highest hourly mean was at **19:00 IST** (28.15 µg/m³). Commute windows (07:00–09:59 and 17:00–19:59) averaged **26.83 µg/m³** (median 21.70) versus **26.03 µg/m³** at other hours.
+2. **Rain comparison:** rain hours averaged **11.35 µg/m³** across 482 hours and dry hours averaged **34.10 µg/m³** across 910 hours. Hours immediately before a rainy next hour averaged **11.24 µg/m³** versus **34.17 µg/m³** otherwise. These are descriptive associations, not evidence that rain caused a change.
+3. **Sunday:** mean of hourly PM2.5 averages was **29.01 µg/m³** on Sundays and **25.72 µg/m³** Monday–Saturday. Interpret cautiously with this short sample.
 
 ## Caveats
 
