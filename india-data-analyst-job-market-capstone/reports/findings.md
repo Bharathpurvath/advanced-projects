@@ -2,28 +2,28 @@
 
 Data source: [Himalayas public jobs API](https://himalayas.app/api). This is a remote-job search sample filtered for India eligibility, not all jobs in India.
 
-Successful pulls: 8. The latest API search reported 453 keyword candidates; the title filter retained 42 distinct analyst listings.
+Successful pulls: 9. The latest API search reported 433 keyword candidates; the title filter retained 37 distinct analyst listings.
 
 The collector keeps data analyst, analytics analyst, and business-intelligence analyst titles; content-only matches are excluded.
 
 ## Most frequently detected skills
 
-Counts are from the latest pull (42 listings); a listing may mention multiple skills.
+Counts are from the latest pull (37 listings); a listing may mention multiple skills.
 
-- SQL: 31 listings (73.8%).
-- Data visualization: 29 listings (69.0%).
-- Python: 23 listings (54.8%).
-- Communication: 22 listings (52.4%).
-- Excel: 21 listings (50.0%).
-- Statistics: 21 listings (50.0%).
-- Power BI: 20 listings (47.6%).
-- Tableau: 18 listings (42.9%).
-- ETL / data pipelines: 11 listings (26.2%).
-- Machine learning: 10 listings (23.8%).
+- SQL: 30 listings (81.1%).
+- Data visualization: 27 listings (73.0%).
+- Python: 21 listings (56.8%).
+- Excel: 20 listings (54.1%).
+- Communication: 19 listings (51.4%).
+- Power BI: 19 listings (51.4%).
+- Statistics: 18 listings (48.6%).
+- Tableau: 18 listings (48.6%).
+- ETL / data pipelines: 10 listings (27.0%).
+- Cloud (AWS/Azure/GCP): 9 listings (24.3%).
 
 ## Advertised salary coverage
 
-10 of 42 latest listings (23.8%) disclose a salary range. See `salary_by_experience.csv` for salary groups split by experience label, currency, and period. Values are not converted across currencies or periods.
+8 of 37 latest listings (21.6%) disclose a salary range. See `salary_by_experience.csv` for salary groups split by experience label, currency, and period. Values are not converted across currencies or periods.
 
 ## Change across weekly pulls
 
