@@ -1,23 +1,27 @@
 role_family,skill,postings
-BI analyst,Data visualization,3
-BI analyst,ETL / data pipelines,3
-BI analyst,Excel,2
-BI analyst,Python,2
-BI analyst,SQL,2
-BI analyst,Tableau,2
-BI analyst,Communication,1
+Analytics analyst,Cloud (AWS/Azure/GCP),1
+Analytics analyst,Communication,1
+Analytics analyst,Data visualization,1
+Analytics analyst,ETL / data pipelines,1
+Analytics analyst,Power BI,1
+Analytics analyst,Python,1
+Analytics analyst,SQL,1
+BI analyst,Data visualization,2
+BI analyst,ETL / data pipelines,2
+BI analyst,Excel,1
 BI analyst,Machine learning,1
-BI analyst,Power BI,1
-BI analyst,Statistics,1
-Data analyst,SQL,28
-Data analyst,Data visualization,24
-Data analyst,Python,19
-Data analyst,Communication,18
-Data analyst,Excel,18
-Data analyst,Power BI,18
-Data analyst,Statistics,17
-Data analyst,Tableau,16
-Data analyst,Cloud (AWS/Azure/GCP),9
-Data analyst,Machine learning,8
-Data analyst,ETL / data pipelines,7
-Data analyst,Big data (Spark/Hadoop),4
+BI analyst,Python,1
+BI analyst,SQL,1
+BI analyst,Tableau,1
+Data analyst,SQL,24
+Data analyst,Data visualization,21
+Data analyst,Python,18
+Data analyst,Communication,17
+Data analyst,Power BI,16
+Data analyst,Excel,15
+Data analyst,Tableau,15
+Data analyst,Statistics,13
+Data analyst,Cloud (AWS/Azure/GCP),10
+Data analyst,ETL / data pipelines,6
+Data analyst,Machine learning,6
+Data analyst,Big data (Spark/Hadoop),3
