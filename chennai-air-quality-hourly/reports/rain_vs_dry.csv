@@ -1,3 +1,3 @@
 is_rain,pm2_5_mean,pm2_5_median,hours,condition
-False,34.02329351535836,33.65,1172,Dry hour
-True,11.793897637795276,7.9,508,Rain hour
+False,34.10838272650297,33.9,1181,Dry hour
+True,12.91491395793499,8.2,523,Rain hour
