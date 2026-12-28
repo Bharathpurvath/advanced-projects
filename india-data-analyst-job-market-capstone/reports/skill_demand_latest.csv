@@ -1,13 +1,13 @@
 pull_id,skill,postings,pct_postings
-e897a210-d3f3-426f-9cd1-4f589b05227d,SQL,26,78.8
-e897a210-d3f3-426f-9cd1-4f589b05227d,Data visualization,24,72.7
-e897a210-d3f3-426f-9cd1-4f589b05227d,Python,20,60.6
-e897a210-d3f3-426f-9cd1-4f589b05227d,Communication,18,54.5
-e897a210-d3f3-426f-9cd1-4f589b05227d,Power BI,17,51.5
-e897a210-d3f3-426f-9cd1-4f589b05227d,Excel,16,48.5
-e897a210-d3f3-426f-9cd1-4f589b05227d,Tableau,16,48.5
-e897a210-d3f3-426f-9cd1-4f589b05227d,Statistics,13,39.4
-e897a210-d3f3-426f-9cd1-4f589b05227d,Cloud (AWS/Azure/GCP),11,33.3
-e897a210-d3f3-426f-9cd1-4f589b05227d,ETL / data pipelines,9,27.3
-e897a210-d3f3-426f-9cd1-4f589b05227d,Machine learning,7,21.2
-e897a210-d3f3-426f-9cd1-4f589b05227d,Big data (Spark/Hadoop),3,9.1
+8021fc62-1692-4f5d-a035-036bfe2f5110,SQL,27,81.8
+8021fc62-1692-4f5d-a035-036bfe2f5110,Data visualization,24,72.7
+8021fc62-1692-4f5d-a035-036bfe2f5110,Python,20,60.6
+8021fc62-1692-4f5d-a035-036bfe2f5110,Communication,17,51.5
+8021fc62-1692-4f5d-a035-036bfe2f5110,Excel,16,48.5
+8021fc62-1692-4f5d-a035-036bfe2f5110,Power BI,16,48.5
+8021fc62-1692-4f5d-a035-036bfe2f5110,Tableau,16,48.5
+8021fc62-1692-4f5d-a035-036bfe2f5110,Statistics,13,39.4
+8021fc62-1692-4f5d-a035-036bfe2f5110,Cloud (AWS/Azure/GCP),11,33.3
+8021fc62-1692-4f5d-a035-036bfe2f5110,ETL / data pipelines,10,30.3
+8021fc62-1692-4f5d-a035-036bfe2f5110,Machine learning,7,21.2
+8021fc62-1692-4f5d-a035-036bfe2f5110,Big data (Spark/Hadoop),3,9.1

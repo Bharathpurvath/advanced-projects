@@ -2,7 +2,7 @@
 
 Data source: [Himalayas public jobs API](https://himalayas.app/api). This is a remote-job search sample filtered for India eligibility, not all jobs in India.
 
-Successful pulls: 10. The latest API search reported 400 keyword candidates; the title filter retained 33 distinct analyst listings.
+Successful pulls: 11. The latest API search reported 400 keyword candidates; the title filter retained 33 distinct analyst listings.
 
 The collector keeps data analyst, analytics analyst, and business-intelligence analyst titles; content-only matches are excluded.
 
@@ -10,16 +10,16 @@ The collector keeps data analyst, analytics analyst, and business-intelligence a
 
 Counts are from the latest pull (33 listings); a listing may mention multiple skills.
 
-- SQL: 26 listings (78.8%).
+- SQL: 27 listings (81.8%).
 - Data visualization: 24 listings (72.7%).
 - Python: 20 listings (60.6%).
-- Communication: 18 listings (54.5%).
-- Power BI: 17 listings (51.5%).
-- Excel: 16 listings (48.5%).
+- Communication: 17 listings (51.5%).
 - Tableau: 16 listings (48.5%).
+- Power BI: 16 listings (48.5%).
+- Excel: 16 listings (48.5%).
 - Statistics: 13 listings (39.4%).
 - Cloud (AWS/Azure/GCP): 11 listings (33.3%).
-- ETL / data pipelines: 9 listings (27.3%).
+- ETL / data pipelines: 10 listings (30.3%).
 
 ## Advertised salary coverage
 
